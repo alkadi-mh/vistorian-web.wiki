@@ -12,7 +12,10 @@ The Vistorian is a research prototype to build better visualizations for multiva
 The goal of this study is to understand how the Vistorian is used to improve its features and usability. 
 
 ## How are we running the study?
-If you agree to be logged, you will be offered the chance to use the bookmark tool and we will  anonymously log how you use the Vistorian, such as the fact that you have opened a node link diagram or a matrix visualization; the fact that you have used an interactive filter on your data, or the fact that you have uploaded of a new data file. To relate logged events to the same user, the Vistorian will create a unique random ID for you in your browser cache, independent from your IP address and other potentially identifiable personal information. No cookies are used and emptying your browser cache will erase your ID. 
+After you agree to participate a Bookmark feature will be added to the Vistorian user interface. You are asked to use the Vistorian in a normal manner. The Vistorian will log your activity anonymously (e.g. the fact that you created a node link diagram or a matrix, which filters were used, or the fact that you uploaded a new file or saved a bookmark). When you save a bookmark you will be able to type personal notes associated with the bookmark, then you will be asked to characterize the type of work you were doing before saving the bookmark by choosing among a small number of categories.  You will be able to ask questions at any time during the study, and the Vistorian team will be available to help you use the Vistorian if you encounter problems.
+To relate logged events to the same user, the Vistorian will create a unique random ID for you in your browser cache, independent from your IP address and other potentially identifiable personal information. No cookies are used and emptying your browser cache will erase your ID. 
+
+
 
 ## What are the events' being logged?
 Here is an example of the nature of the events being logged:
